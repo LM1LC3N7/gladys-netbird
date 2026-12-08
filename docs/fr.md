@@ -259,3 +259,5 @@ l'adresse du serveur, l'IP publique ni la localisation d'un client.
   changer une règle).
 - Pas testée avec NetBird Cloud ni avec un serveur auto-hébergé, ni avec les
   différents rôles de NetBird : voir TODO.md dans le dépôt.
+
+NetBird et son logo sont des marques de NetBird GmbH. Cette intégration est non officielle, sans lien avec NetBird GmbH ni approuvée par NetBird GmbH.

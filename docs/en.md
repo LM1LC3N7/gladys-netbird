@@ -237,3 +237,5 @@ peer.
 - Read only in this version: no command (delete a peer, change a rule).
 - Not tested with NetBird Cloud nor a self-hosted server, nor with the
   different roles of NetBird: see TODO.md in the repository.
+
+NetBird and its logo are trademarks of NetBird GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by NetBird GmbH.

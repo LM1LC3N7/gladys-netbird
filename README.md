@@ -96,3 +96,5 @@ the multi-arch image to GHCR and publishes the GitHub Release.
 ## License
 
 Apache-2.0.
+
+NetBird and its logo are trademarks of NetBird GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by NetBird GmbH.

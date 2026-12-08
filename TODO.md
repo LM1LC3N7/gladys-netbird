@@ -95,6 +95,7 @@ up to date at the end of every milestone.
 
 ## Decisions
 
+- Logo/trademark (2026-12-08): official logo from the header of https://netbird.io/ (light logo, dark card); owner NetBird GmbH read in https://netbird.io/imprint (terms https://netbird.io/terms: no logo rule). The card half-hides one node of the drawing.
 - **Duplicate check**: done by the main session (no NetBird module on
   GitHub, the store nor the forum on 2026-10-17); not repeated here.
 - **Reuse**: no library: the NetBird API is plain REST and the client is

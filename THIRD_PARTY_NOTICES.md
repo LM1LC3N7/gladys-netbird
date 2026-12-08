@@ -10,8 +10,9 @@ depending on its parts) is only talked to: this integration reads the
 documented REST API of the NetBird management server
 (<https://docs.netbird.io/api>: `/api/users/current`, `/api/peers`,
 `/api/accounts`, the `Authorization: Token <PAT>` header). No line of
-NetBird's own code is used, copied or adapted. NetBird is a trademark of its
-owners; this integration is unofficial and not affiliated with them.
+NetBird's own code is used, copied or adapted.
+
+NetBird and its logo are trademarks of NetBird GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by NetBird GmbH.
 
 ## prohand/gladys-tailscale
 
